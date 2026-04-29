@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Cosmic defaults */
+html,
+body {
+  height: 100%;
+}
+
