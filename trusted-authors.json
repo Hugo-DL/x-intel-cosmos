@@ -1,0 +1,1007 @@
+{
+  "authors": [
+    {
+      "handle": "0xfluid",
+      "category": "defi",
+      "notes": "Fluid — Lending/DEX"
+    },
+    {
+      "handle": "0xgingergirl",
+      "category": "prediction-markets",
+      "notes": "Top Female Voice"
+    },
+    {
+      "handle": "0xHamz",
+      "category": "research-thread",
+      "notes": "DeFi deep dives"
+    },
+    {
+      "handle": "AaveAave",
+      "category": "defi",
+      "notes": "Aave — Lending"
+    },
+    {
+      "handle": "abcampbell",
+      "category": "macro",
+      "notes": "Macro"
+    },
+    {
+      "handle": "adamscochran",
+      "category": "research-thread",
+      "notes": "Investment theses"
+    },
+    {
+      "handle": "agnostoxxx",
+      "category": "macro",
+      "notes": "Macro"
+    },
+    {
+      "handle": "AlexFinn",
+      "category": "ai",
+      "notes": ""
+    },
+    {
+      "handle": "AnthonySassano",
+      "category": "thought-leader",
+      "notes": "ETH ecosystem (The Daily Gwei)"
+    },
+    {
+      "handle": "AnthropicAI",
+      "category": "ai",
+      "notes": "Anthropic official"
+    },
+    {
+      "handle": "arbitrum",
+      "category": "l1-l2",
+      "notes": "Arbitrum"
+    },
+    {
+      "handle": "Aster_DEX",
+      "category": "defi",
+      "notes": "Aster — Perp DEX"
+    },
+    {
+      "handle": "avax",
+      "category": "l1-l2",
+      "notes": "Avalanche"
+    },
+    {
+      "handle": "AviFelman",
+      "category": "thought-leader",
+      "notes": "Crypto macro"
+    },
+    {
+      "handle": "balajis",
+      "category": "macro",
+      "notes": "Network state, tech/crypto"
+    },
+    {
+      "handle": "base",
+      "category": "l1-l2",
+      "notes": "Base (Coinbase L2)"
+    },
+    {
+      "handle": "bcherny",
+      "category": "ai",
+      "notes": "Claude Code engineer"
+    },
+    {
+      "handle": "benwfreeman1",
+      "category": "prediction-markets",
+      "notes": "Niche Specialist"
+    },
+    {
+      "handle": "BlondiePredicts",
+      "category": "prediction-markets",
+      "notes": "Top Female Voice"
+    },
+    {
+      "handle": "BrettfromDJ",
+      "category": "ai",
+      "notes": ""
+    },
+    {
+      "handle": "brian_armstrong",
+      "category": "thought-leader",
+      "notes": "Coinbase CEO"
+    },
+    {
+      "handle": "CamiRusso",
+      "category": "thought-leader",
+      "notes": "The Defiant, DeFi journalism"
+    },
+    {
+      "handle": "CantonNetwork",
+      "category": "l1-l2",
+      "notes": "Canton"
+    },
+    {
+      "handle": "catboyautist",
+      "category": "prediction-markets",
+      "notes": "Top Trader"
+    },
+    {
+      "handle": "cdixon",
+      "category": "thought-leader",
+      "notes": "a16z crypto"
+    },
+    {
+      "handle": "chameleon_jeff",
+      "category": "thought-leader",
+      "notes": "DeFi commentary"
+    },
+    {
+      "handle": "charliepgarcia",
+      "category": "macro",
+      "notes": "Macro"
+    },
+    {
+      "handle": "ChrisMurphyCT",
+      "category": "prediction-markets",
+      "notes": "Controversial"
+    },
+    {
+      "handle": "circle",
+      "category": "defi",
+      "notes": "USDC, institutional stablecoin"
+    },
+    {
+      "handle": "citrini",
+      "category": "macro",
+      "notes": "Citrini Research — thematic equity investing & global macro (Substack)"
+    },
+    {
+      "handle": "cobie",
+      "category": "thought-leader",
+      "notes": "Trader takes, CT culture"
+    },
+    {
+      "handle": "cobybets1",
+      "category": "prediction-markets",
+      "notes": "Top Trader"
+    },
+    {
+      "handle": "CoinDesk",
+      "category": "news",
+      "notes": "CoinDesk — News"
+    },
+    {
+      "handle": "Cointelegraph",
+      "category": "news",
+      "notes": "Cointelegraph — News"
+    },
+    {
+      "handle": "conksresearch",
+      "category": "macro",
+      "notes": "Macro"
+    },
+    {
+      "handle": "corbin_braun",
+      "category": "ai",
+      "notes": ""
+    },
+    {
+      "handle": "CryptoHayes",
+      "category": "macro",
+      "notes": "Macro, narratives"
+    },
+    {
+      "handle": "CurveFinance",
+      "category": "defi",
+      "notes": "Curve — DEX/Stables"
+    },
+    {
+      "handle": "cz_binance",
+      "category": "thought-leader",
+      "notes": "Binance founder"
+    },
+    {
+      "handle": "DancingEddie_",
+      "category": "prediction-markets",
+      "notes": "Controversial"
+    },
+    {
+      "handle": "DeFi_Made_Here",
+      "category": "defi",
+      "notes": "DeFi tutorials & analysis"
+    },
+    {
+      "handle": "DefiIgnas",
+      "category": "defi",
+      "notes": "DeFi alpha, threads"
+    },
+    {
+      "handle": "DefiLlama",
+      "category": "data",
+      "notes": "TVL, protocol metrics"
+    },
+    {
+      "handle": "DefiMoon",
+      "category": "defi",
+      "notes": "Yield farming alpha"
+    },
+    {
+      "handle": "Domahhhh",
+      "category": "prediction-markets",
+      "notes": "Top Trader"
+    },
+    {
+      "handle": "Dune",
+      "category": "data",
+      "notes": "Dune — Analytics"
+    },
+    {
+      "handle": "DustinGouker",
+      "category": "prediction-markets",
+      "notes": "Controversial"
+    },
+    {
+      "handle": "dylan522p",
+      "category": "ai",
+      "notes": "AI / Semiconductors"
+    },
+    {
+      "handle": "Dynamo_Patrick",
+      "category": "thought-leader",
+      "notes": "DeFi research"
+    },
+    {
+      "handle": "eliant_capital",
+      "category": "macro",
+      "notes": "Macro"
+    },
+    {
+      "handle": "emmaleevance",
+      "category": "prediction-markets",
+      "notes": "Top Female Voice"
+    },
+    {
+      "handle": "eptwts",
+      "category": "ai",
+      "notes": ""
+    },
+    {
+      "handle": "ethena",
+      "category": "defi",
+      "notes": "Ethena — Synthetic USD"
+    },
+    {
+      "handle": "ethereum",
+      "category": "l1-l2",
+      "notes": "Ethereum"
+    },
+    {
+      "handle": "eulerfinance",
+      "category": "defi",
+      "notes": "Euler — Lending"
+    },
+    {
+      "handle": "EXM7777",
+      "category": "ai",
+      "notes": ""
+    },
+    {
+      "handle": "fabknowledge",
+      "category": "ai",
+      "notes": "Fabricated Knowledge — AI"
+    },
+    {
+      "handle": "Foster",
+      "category": "prediction-markets",
+      "notes": "Niche Specialist"
+    },
+    {
+      "handle": "GaetenD",
+      "category": "prediction-markets",
+      "notes": "Niche Specialist"
+    },
+    {
+      "handle": "gauntlet_xyz",
+      "category": "data",
+      "notes": "Risk management, simulation"
+    },
+    {
+      "handle": "GearboxProtocol",
+      "category": "defi",
+      "notes": "Gearbox — Leveraged DeFi"
+    },
+    {
+      "handle": "gigiialc",
+      "category": "prediction-markets",
+      "notes": "Top Female Voice"
+    },
+    {
+      "handle": "gizakdag",
+      "category": "ai",
+      "notes": ""
+    },
+    {
+      "handle": "Globalflows",
+      "category": "macro",
+      "notes": "Macro"
+    },
+    {
+      "handle": "godofprompt",
+      "category": "ai",
+      "notes": ""
+    },
+    {
+      "handle": "GoogleDeepMind",
+      "category": "ai",
+      "notes": "Google DeepMind"
+    },
+    {
+      "handle": "gregisenberg",
+      "category": "ai",
+      "notes": ""
+    },
+    {
+      "handle": "HighCoinviction",
+      "category": "research-thread",
+      "notes": "Protocol analysis"
+    },
+    {
+      "handle": "hosseeb",
+      "category": "thought-leader",
+      "notes": "VC perspective (Dragonfly)"
+    },
+    {
+      "handle": "HyperliquidX",
+      "category": "l1-l2",
+      "notes": "Hyperliquid"
+    },
+    {
+      "handle": "infiniFi",
+      "category": "defi",
+      "notes": "DeFi protocol"
+    },
+    {
+      "handle": "j0hnwang",
+      "category": "prediction-markets",
+      "notes": "Crypto & Tech Integrator"
+    },
+    {
+      "handle": "jackfriks",
+      "category": "ai",
+      "notes": ""
+    },
+    {
+      "handle": "JoshKale",
+      "category": "thought-leader",
+      "notes": "DeFi analysis"
+    },
+    {
+      "handle": "k3_capital",
+      "category": "defi",
+      "notes": "DeFi investment"
+    },
+    {
+      "handle": "karpathy",
+      "category": "ai",
+      "notes": ""
+    },
+    {
+      "handle": "Kingbootoshi",
+      "category": "ai",
+      "notes": ""
+    },
+    {
+      "handle": "kloss_xyz",
+      "category": "ai",
+      "notes": ""
+    },
+    {
+      "handle": "LastBearStandng",
+      "category": "macro",
+      "notes": "Macro"
+    },
+    {
+      "handle": "laurashin",
+      "category": "thought-leader",
+      "notes": "Crypto journalist"
+    },
+    {
+      "handle": "levelsio",
+      "category": "ai",
+      "notes": ""
+    },
+    {
+      "handle": "LLMJunky",
+      "category": "ai",
+      "notes": "Codex power user"
+    },
+    {
+      "handle": "lookonchain",
+      "category": "data",
+      "notes": "Whale movements, smart money"
+    },
+    {
+      "handle": "luanalopeslara",
+      "category": "prediction-markets",
+      "notes": "GOAT — Top Polymarket trader"
+    },
+    {
+      "handle": "LynAldenContact",
+      "category": "macro",
+      "notes": "Macro economics"
+    },
+    {
+      "handle": "MakerDAO",
+      "category": "defi",
+      "notes": "Stablecoin issuer (Sky)"
+    },
+    {
+      "handle": "mansourtarek_",
+      "category": "prediction-markets",
+      "notes": "GOAT — Top Polymarket trader"
+    },
+    {
+      "handle": "matthuang",
+      "category": "thought-leader",
+      "notes": "Paradigm"
+    },
+    {
+      "handle": "Maverick_Equity",
+      "category": "macro",
+      "notes": "Macro"
+    },
+    {
+      "handle": "megaeth",
+      "category": "l1-l2",
+      "notes": "MegaETH — L2"
+    },
+    {
+      "handle": "MengTo",
+      "category": "ai",
+      "notes": ""
+    },
+    {
+      "handle": "merlinscapital",
+      "category": "macro",
+      "notes": "Macro"
+    },
+    {
+      "handle": "MessariCrypto",
+      "category": "research-thread",
+      "notes": "Market research"
+    },
+    {
+      "handle": "meta_alchemist",
+      "category": "ai",
+      "notes": ""
+    },
+    {
+      "handle": "MikeIppolito_",
+      "category": "thought-leader",
+      "notes": "Blockworks co-founder"
+    },
+    {
+      "handle": "monad_xyz",
+      "category": "l1-l2",
+      "notes": "Monad"
+    },
+    {
+      "handle": "Morpho",
+      "category": "defi",
+      "notes": "Morpho — Lending"
+    },
+    {
+      "handle": "mrjasonchoi",
+      "category": "research-thread",
+      "notes": "Crypto VC (Tangent)"
+    },
+    {
+      "handle": "naval",
+      "category": "ai",
+      "notes": "Naval Ravikant"
+    },
+    {
+      "handle": "notthreadguy",
+      "category": "thought-leader",
+      "notes": "Threads, narratives"
+    },
+    {
+      "handle": "NousResearch",
+      "category": "ai",
+      "notes": "Nous Research — open-source LLM fine-tuning & research lab"
+    },
+    {
+      "handle": "OndoFinance",
+      "category": "defi",
+      "notes": "RWA tokenization"
+    },
+    {
+      "handle": "OpenAI",
+      "category": "ai",
+      "notes": "OpenAI official"
+    },
+    {
+      "handle": "optimism",
+      "category": "l1-l2",
+      "notes": "Optimism"
+    },
+    {
+      "handle": "pendle_fi",
+      "category": "defi",
+      "notes": "Pendle — Yield"
+    },
+    {
+      "handle": "PlasmaFDN",
+      "category": "l1-l2",
+      "notes": "Plasma"
+    },
+    {
+      "handle": "polkadot",
+      "category": "l1-l2",
+      "notes": "Polkadot"
+    },
+    {
+      "handle": "poly_data",
+      "category": "prediction-markets",
+      "notes": "Crypto & Tech Integrator — Polymarket analytics"
+    },
+    {
+      "handle": "Polymarket",
+      "category": "prediction-markets",
+      "notes": "Polymarket — Prediction Markets"
+    },
+    {
+      "handle": "PredMTrader",
+      "category": "prediction-markets",
+      "notes": "Niche Specialist"
+    },
+    {
+      "handle": "Re7Capital",
+      "category": "defi",
+      "notes": "DeFi research & investment"
+    },
+    {
+      "handle": "Re7Labs",
+      "category": "defi",
+      "notes": "DeFi research"
+    },
+    {
+      "handle": "reservoir_xyz",
+      "category": "defi",
+      "notes": "NFT/DeFi infrastructure"
+    },
+    {
+      "handle": "Rewkang",
+      "category": "thought-leader",
+      "notes": "Crypto VC"
+    },
+    {
+      "handle": "rileybrown",
+      "category": "ai",
+      "notes": ""
+    },
+    {
+      "handle": "Route2FI",
+      "category": "defi",
+      "notes": "DeFi strategies"
+    },
+    {
+      "handle": "RyanSAdams",
+      "category": "thought-leader",
+      "notes": "Bankless co-founder"
+    },
+    {
+      "handle": "sama",
+      "category": "ai",
+      "notes": "Sam Altman — OpenAI CEO"
+    },
+    {
+      "handle": "SaulCapital",
+      "category": "defi",
+      "notes": "DeFi research & alpha"
+    },
+    {
+      "handle": "saylor",
+      "category": "macro",
+      "notes": "Bitcoin maxi, MicroStrategy"
+    },
+    {
+      "handle": "shayne_coplan",
+      "category": "prediction-markets",
+      "notes": "GOAT — Polymarket founder"
+    },
+    {
+      "handle": "skyecosystem",
+      "category": "defi",
+      "notes": "Sky (ex-Maker) — Stablecoin"
+    },
+    {
+      "handle": "solana",
+      "category": "l1-l2",
+      "notes": "Solana"
+    },
+    {
+      "handle": "StaniKulechov",
+      "category": "defi",
+      "notes": "Aave founder"
+    },
+    {
+      "handle": "Starknet",
+      "category": "l1-l2",
+      "notes": "Starknet"
+    },
+    {
+      "handle": "SteakhouseFi",
+      "category": "defi",
+      "notes": "RWA/DeFi treasury management"
+    },
+    {
+      "handle": "steipete",
+      "category": "ai",
+      "notes": ""
+    },
+    {
+      "handle": "SuiNetwork",
+      "category": "l1-l2",
+      "notes": "Sui"
+    },
+    {
+      "handle": "taobanker",
+      "category": "macro",
+      "notes": "Macro"
+    },
+    {
+      "handle": "Teknium",
+      "category": "ai",
+      "notes": "Teknium — AI/ML researcher, Nous Research co-founder"
+    },
+    {
+      "handle": "TheBlockCo",
+      "category": "news",
+      "notes": "The Block — News"
+    },
+    {
+      "handle": "TheGrandeTop10",
+      "category": "prediction-markets",
+      "notes": "Niche Specialist"
+    },
+    {
+      "handle": "theonejvo",
+      "category": "ai",
+      "notes": ""
+    },
+    {
+      "handle": "thsottiaux",
+      "category": "ai",
+      "notes": "OpenAI/Codex content"
+    },
+    {
+      "handle": "TokenTerminal",
+      "category": "data",
+      "notes": "Protocol revenue, fundamentals"
+    },
+    {
+      "handle": "toly",
+      "category": "thought-leader",
+      "notes": "Solana co-founder"
+    },
+    {
+      "handle": "trq212",
+      "category": "ai",
+      "notes": "Claude Code content creator"
+    },
+    {
+      "handle": "TrustlessState",
+      "category": "thought-leader",
+      "notes": "David Hoffman — Bankless"
+    },
+    {
+      "handle": "UMAprotocol",
+      "category": "prediction-markets",
+      "notes": "Crypto & Tech Integrator — Optimistic oracle for prediction markets"
+    },
+    {
+      "handle": "Unchained_pod",
+      "category": "news",
+      "notes": "Podcast/News"
+    },
+    {
+      "handle": "Uniswap",
+      "category": "defi",
+      "notes": "Uniswap — DEX"
+    },
+    {
+      "handle": "VitalikButerin",
+      "category": "thought-leader",
+      "notes": "Ethereum co-founder"
+    },
+    {
+      "handle": "WatcherGuru",
+      "category": "news",
+      "notes": "Breaking news"
+    },
+    {
+      "handle": "WuBlockchain",
+      "category": "news",
+      "notes": "News (Asia focus)"
+    },
+    {
+      "handle": "yieldsandmore",
+      "category": "defi",
+      "notes": "Yield strategies"
+    },
+    {
+      "handle": "zachxbt",
+      "category": "data",
+      "notes": "On-chain investigations"
+    }
+  ],
+  "handles": [
+    "0xfluid",
+    "0xgingergirl",
+    "0xHamz",
+    "AaveAave",
+    "adamscochran",
+    "AlexFinn",
+    "AmirMushich",
+    "AnthonySassano",
+    "arbitrum",
+    "Aster_DEX",
+    "AviFelman",
+    "balajis",
+    "base",
+    "benwfreeman1",
+    "BlondiePredicts",
+    "BrettfromDJ",
+    "brian_armstrong",
+    "CamiRusso",
+    "CantonNetwork",
+    "catboyautist",
+    "cdixon",
+    "chameleon_jeff",
+    "ChrisMurphyCT",
+    "circle",
+    "cobie",
+    "cobybets1",
+    "corbin_braun",
+    "CryptoHayes",
+    "CurveFinance",
+    "cz_binance",
+    "DancingEddie_",
+    "davidhoffman___",
+    "DeFi_Made_Here",
+    "DefiIgnas",
+    "DefiLlama",
+    "DeFiMoon_",
+    "Domahhhh",
+    "DuneAnalytics",
+    "DustinGouker",
+    "Dynamo_Patrick",
+    "emmaleevance",
+    "eptwts",
+    "ethena",
+    "ethereum",
+    "eulerfinance",
+    "EXM7777",
+    "Foster",
+    "GaetenD",
+    "gauntlet_xyz",
+    "gigiialc",
+    "gizakdag",
+    "godofprompt",
+    "gregisenberg",
+    "haaborni",
+    "HighCoinviction",
+    "hosseeb",
+    "HyperliquidX",
+    "infiniFi",
+    "j0hnwang",
+    "jaborwski",
+    "jackfriks",
+    "joel_john95",
+    "JoshKale",
+    "k3_capital",
+    "karpathy",
+    "Kingbootoshi",
+    "kloss_xyz",
+    "laurashin",
+    "lemaborern",
+    "levelsio",
+    "lookonchain",
+    "luanalopeslara",
+    "LynAldenContact",
+    "MakerDAO",
+    "mansourtarek_",
+    "matthuang",
+    "megaeth_labs",
+    "MengTo",
+    "MessariCrypto",
+    "meta_alchemist",
+    "MikeIppolito_",
+    "monad_xyz",
+    "Morpho",
+    "mrjasonchoi",
+    "napaborern",
+    "notthreadguy",
+    "OndoFinance",
+    "optimism",
+    "pendle_fi",
+    "PlasmaFDN",
+    "polkadot",
+    "poly_data",
+    "Polymarket",
+    "PredMTrader",
+    "Re7Capital",
+    "Re7Labs",
+    "reservoir_xyz",
+    "Rewkang",
+    "rileybrown",
+    "Route2FI",
+    "RyanSAdams",
+    "SaulCapital",
+    "saylor",
+    "shayne_coplan",
+    "skyecosystem",
+    "solana",
+    "StaniKulechov",
+    "SteakhouseFi",
+    "steipete",
+    "SuiNetwork",
+    "TheBlock__",
+    "TheGrandeTop10",
+    "theonejvo",
+    "TokenTerminal",
+    "toly",
+    "TrustlessState",
+    "UMAprotocol",
+    "Unchained_pod",
+    "Uniswap",
+    "VitalikButerin",
+    "WatcherGuru",
+    "WillClemente",
+    "WuBlockchain",
+    "yieldsandmore",
+    "zachxbt",
+    "citrini",
+    "Teknium1",
+    "NousResearch",
+    "trq212",
+    "bcherny",
+    "OpenAI",
+    "thsottiaux",
+    "LLMJunky",
+    "AnthropicAI"
+  ],
+  "handles_lower": [
+    "0xfluid",
+    "0xgingergirl",
+    "0xhamz",
+    "aaveaave",
+    "adamscochran",
+    "alexfinn",
+    "amirmushich",
+    "anthonysassano",
+    "arbitrum",
+    "aster_dex",
+    "avifelman",
+    "balajis",
+    "base",
+    "benwfreeman1",
+    "blondiepredicts",
+    "brettfromdj",
+    "brian_armstrong",
+    "camirusso",
+    "cantonnetwork",
+    "catboyautist",
+    "cdixon",
+    "chameleon_jeff",
+    "chrismurphyct",
+    "circle",
+    "cobie",
+    "cobybets1",
+    "corbin_braun",
+    "cryptohayes",
+    "curvefinance",
+    "cz_binance",
+    "dancingeddie_",
+    "davidhoffman___",
+    "defi_made_here",
+    "defiignas",
+    "defillama",
+    "defimoon_",
+    "domahhhh",
+    "duneanalytics",
+    "dustingouker",
+    "dynamo_patrick",
+    "emmaleevance",
+    "eptwts",
+    "ethena",
+    "ethereum",
+    "eulerfinance",
+    "exm7777",
+    "foster",
+    "gaetend",
+    "gauntlet_xyz",
+    "gigiialc",
+    "gizakdag",
+    "godofprompt",
+    "gregisenberg",
+    "haaborni",
+    "highcoinviction",
+    "hosseeb",
+    "hyperliquidx",
+    "infinifi",
+    "j0hnwang",
+    "jaborwski",
+    "jackfriks",
+    "joel_john95",
+    "joshkale",
+    "k3_capital",
+    "karpathy",
+    "kingbootoshi",
+    "kloss_xyz",
+    "laurashin",
+    "lemaborern",
+    "levelsio",
+    "lookonchain",
+    "luanalopeslara",
+    "lynaldencontact",
+    "makerdao",
+    "mansourtarek_",
+    "matthuang",
+    "megaeth_labs",
+    "mengto",
+    "messaricrypto",
+    "meta_alchemist",
+    "mikeippolito_",
+    "monad_xyz",
+    "morpho",
+    "mrjasonchoi",
+    "napaborern",
+    "notthreadguy",
+    "ondofinance",
+    "optimism",
+    "pendle_fi",
+    "plasmafdn",
+    "polkadot",
+    "poly_data",
+    "polymarket",
+    "predmtrader",
+    "re7capital",
+    "re7labs",
+    "reservoir_xyz",
+    "rewkang",
+    "rileybrown",
+    "route2fi",
+    "ryansadams",
+    "saulcapital",
+    "saylor",
+    "shayne_coplan",
+    "skyecosystem",
+    "solana",
+    "stanikulechov",
+    "steakhousefi",
+    "steipete",
+    "suinetwork",
+    "theblock__",
+    "thegrandetop10",
+    "theonejvo",
+    "tokenterminal",
+    "toly",
+    "trustlessstate",
+    "umaprotocol",
+    "unchained_pod",
+    "uniswap",
+    "vitalikbuterin",
+    "watcherguru",
+    "willclemente",
+    "wublockchain",
+    "yieldsandmore",
+    "zachxbt",
+    "citrini",
+    "teknium1",
+    "nousresearch",
+    "trq212",
+    "bcherny",
+    "openai",
+    "thsottiaux",
+    "llmjunky",
+    "anthropicai"
+  ],
+  "count": 134
+}
